@@ -3,6 +3,9 @@
 A real-time web application for pharma supply chain managers to monitor cold-chain shipments live. Vaccines and biologics degrade rapidly if temperature drifts outside safe ranges during transit. This app simulates live telemetry (temperature, humidity, location) per shipment, raises instant alerts when thresholds are exceeded, and keeps a permanent immutable audit log of every event.
 
 ---
+## Live Demo
+
+🔗 https://cold-chain-pharma-ledger.vercel.app/login
 
 ## Live Demo Features
 
